@@ -14,7 +14,7 @@ Why? Roblox updates differently for everyone.
 Why? This lets your Discord profile show your friends exactly what you’re playing like "Playing: Blox Fruits" instead of just "Roblox."
 
 The No-Go Zone
-Bubblestrap cannot and will never:
+- Bubblestrap cannot and will never access:
 
 - See or spend your Robux.
 
