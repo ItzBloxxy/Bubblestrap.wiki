@@ -26,4 +26,4 @@ The No-Go Zone
 
 - See your password., etc.
 
-NOTE: If we ever need to add more features, we’ll let you know in our Discord first. Your privacy comes first!
+NOTE: If we ever need to add more features, we’ll let you know in our Discord server first.
