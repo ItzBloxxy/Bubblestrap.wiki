@@ -25,5 +25,3 @@ The No-Go Zone
 - See or spend your Robux.
 
 - See your password., etc.
-
-## NOTE: If we ever need to add more features, we’ll let you know in our Discord server first.
